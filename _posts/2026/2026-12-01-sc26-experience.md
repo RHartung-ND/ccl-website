@@ -3,7 +3,7 @@ layout: post
 title: "Supercomputing 26 Experience: Presenting HPC Site Profiles in Chicago"
 date: 2026-12-01T12:00:00-05:00
 author: Cooperative Computing Lab
-image: /assets/blog/2026/sc26-experience/sc26-banner.png
+image: /assets/blog/2026/sc26-experience/IMG_5038.png
 categories:
   - news
   - publications
