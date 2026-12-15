@@ -35,6 +35,9 @@ links:
   - name: Support
     url: https://github.com/cooperative-computing-lab/cctools/discussions
     background-image: assets/img/software/taskvine/github-discussions.png
+  - name: Public Gemini Notebook
+    url: https://notebook.google.com/notebook/67cec4ac-7c45-4a5b-9ff9-fcff14ad56fb
+    background-image: assets/img/software/taskvine/gemini-notebook.png
 slides:
   - title: TaskVine Design Overview
     img: assets/img/software/taskvine/design-overview-slides.png
