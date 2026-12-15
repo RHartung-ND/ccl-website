@@ -1,4 +1,9 @@
-- title: Portable by Design
+- title: Portable by Design - eScience 2026
   description: Hands-on materials for portable, reproducible scientific workflows with TaskVine, Sciunit, and Floability.
   img: assets/img/software/floability-logo.png
   list_redirect: https://floability.github.io/tutorial-portable-by-design/
+
+- title: Portable by Design - Middleware 2026
+  description: A three-hour hands-on tutorial presented at Middleware 2026. It includes running distributed tasks with TaskVine, capturing and repeating workflows with Sciunit, and packaging notebook workflows for portable deployment with Floability.
+  img: assets/img/software/floability-logo.png
+  list_redirect: https://floability.github.io/tutorial/
